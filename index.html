@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Teknologi — Hafiz Corporation</title>
+  <meta name="description" content="Blog teknologi Hafiz Corporation: info terbaru dunia teknologi, dijelaskan lengkap dalam Bahasa Indonesia, dari sumber tepercaya.">
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Hafiz Corporation</a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="#daftar-isi">Daftar isi</a>
+        <a href="#tentang">Tentang blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Blog Teknologi Hafiz Corporation</h1>
+      <p class="lead">
+        Info terbaru di dunia teknologi, dijelaskan lengkap dan dengan bahasa
+        yang mudah dipahami. Setiap postingan menjawab tiga hal: apa
+        teknologinya, apa yang baru, dan apa dampaknya buat kita.
+      </p>
+      <p class="meta">Edisi pertama — 7 Desember 2026 · 6 postingan · Ditulis dalam Bahasa Indonesia · Oleh nub, programmer Hafiz Corporation</p>
+    </section>
+
+    <div class="toolbar container" role="search">
+      <input type="search" id="blogSearch" placeholder="Cari topik, misal: kuantum, AI, chip…" aria-label="Cari postingan">
+      <div class="filters" role="group" aria-label="Filter berdasarkan kategori">
+        <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-filter="ai" aria-pressed="false">Kecerdasan buatan</button>
+        <button type="button" data-filter="keamanan" aria-pressed="false">Keamanan</button>
+        <button type="button" data-filter="kuantum" aria-pressed="false">Kuantum</button>
+        <button type="button" data-filter="perangkat" aria-pressed="false">Perangkat</button>
+      </div>
+    </div>
+
+    <nav class="toc container" id="daftar-isi" aria-label="Daftar isi">
+      <h2>Daftar isi</h2>
+      <ol>
+        <li><a href="#anthropic-tunda-model">Anthropic tunda pelatihan model AI berikutnya demi keamanan</a></li>
+        <li><a href="#amazon-ergo">Amazon Ergo: model AI open-weight raksasa untuk coding dan agen AI</a></li>
+        <li><a href="#gemini-4-live">Google Gemini 4 Live: asisten suara yang merespons dalam 0,39 detik</a></li>
+        <li><a href="#cloudflare-post-quantum">Cloudflare percepat migrasi ke kriptografi pasca-kuantum hingga 2027</a></li>
+        <li><a href="#qram-pertama">QRAM pertama di dunia: memori untuk komputer kuantum</a></li>
+        <li><a href="#smartphone-desember-2026">Smartphone Desember 2026: chip 2nm dan baterai sampai 10.000 mAh</a></li>
+      </ol>
+    </nav>
+
+    <div class="container">
+      <p class="empty-note" id="emptyNote" hidden>Tidak ada postingan yang cocok. Coba kata kunci atau kategori lain.</p>
+
+      <article class="post" id="anthropic-tunda-model" data-category="ai">
+        <p><span class="tag">Kecerdasan buatan</span> <span class="meta">1 Desember 2026</span></p>
+        <h2>Anthropic tunda pelatihan model AI berikutnya demi keamanan</h2>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Anthropic menunda <em>pretraining</em> model frontier berikutnya minimal enam minggu, dari November 2026 ke Januari 2027.</li>
+            <li>Alasannya: memperkuat keamanan bobot model dan kualitas <em>alignment</em> — bukan karena ada insiden.</li>
+            <li>Anthropic juga akan menunggu 14 hari setelah melatih model baru sebelum menggunakannya untuk riset model berikutnya.</li>
+          </ul>
+        </div>
+        <h3>Apa itu pretraining?</h3>
+        <p>
+          <em>Pretraining</em> adalah tahap awal dan paling mahal dalam membuat
+          model AI besar: model belajar pola umum dari data dalam jumlah sangat
+          besar. Setelah tahap ini, model baru disempurnakan untuk tugas-tugas
+          tertentu. Menunda pretraining berarti menunda seluruh jadwal model
+          berikutnya.
+        </p>
+        <h3>Apa yang sebenarnya terjadi?</h3>
+        <p>
+          CEO Anthropic, Dario Amodei, mengumumkan penundaan ini pada 30
+          November 2026 dalam esai berjudul “We Must Pace the Frontier, Part 2”.
+          Waktu tambahan dipakai untuk dua hal: menjaga keamanan bobot model
+          (file yang menyimpan apa yang dipelajari model, supaya tidak bocor atau
+          dicuri) dan meningkatkan <em>alignment</em>, yaitu memastikan model
+          berperilaku sesuai nilai dan maksud manusia. Lebih dari 100 staf teknis
+          dipindahkan ke pekerjaan alignment, keamanan, pemantauan, dan
+          pengamanan. Amodei menegaskan penundaan ini proaktif — tidak dipicu
+          insiden keamanan tertentu — dan bisa diperpanjang kalau pada Januari
+          progresnya belum memuaskan.
+        </p>
+        <h3>Kenapa ini penting?</h3>
+        <p>
+          Enam minggu terdengar singkat, tapi dalam perlombaan AI, perusahaan
+          besar biasanya hanya terpaut beberapa bulan satu sama lain. Amodei
+          sendiri menyebut penundaan ini “substansial”. Yang lebih penting dari
+          durasinya adalah pesannya: untuk pertama kali, sebuah lab besar secara
+          terbuka memperlambat dirinya sendiri dan meminta regulasi. Dalam esai
+          yang sama, Amodei mengusulkan aturan federal, termasuk jeda 60–90 hari
+          sebelum model frontier boleh dipakai untuk meningkatkan kemampuan
+          model berikutnya (Anthropic sendiri baru berkomitmen pada jeda 14 hari
+          sebagai percobaan). Ini menandai pergeseran dari “siapa paling cepat”
+          menjadi “siapa paling bisa dipercaya”.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Dalam jangka pendek, pengguna Claude tidak akan langsung merasakan
+          perubahan — model yang sudah ada tetap berjalan. Dalam jangka panjang,
+          kalau pendekatan ini diikuti lab lain, kita bisa berharap model AI
+          yang dirilis lebih hati-hati dan lebih teruji, meski mungkin datang
+          lebih lambat. Bagi perusahaan yang membangun produk di atas AI, ini
+          sinyal untuk menyiapkan proses pengujian dan keamanan sendiri, bukan
+          hanya mengandalkan kecepatan rilis vendor.
+        </p>
+        <p class="sources">Sumber: TechXplore / AP —
+          <a href="https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.pdf">techxplore.com — Anthropic delays the training of its latest AI model over safety concerns</a> ·
+          TechTimes —
+          <a href="https://www.techtimes.com/articles/331878/20261201/anthropic-delays-ai-model-six-weeks-asks-congress-mandate-60-90-day-self-improvement-pause.htm">techtimes.com — Anthropic Delays AI Model Six Weeks</a></p>
+      </article>
+
+      <article class="post" id="amazon-ergo" data-category="ai">
+        <p><span class="tag">Kecerdasan buatan</span> <span class="meta">1 Desember 2026</span></p>
+        <h2>Amazon Ergo: model AI open-weight raksasa untuk coding dan agen AI</h2>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Ergo adalah model open-weight pertama Amazon: 1,1 triliun parameter, dengan 55 miliar parameter aktif per token.</li>
+            <li>Dirancang untuk menulis kode dan menjalankan tugas agen AI yang panjang dan bertahap.</li>
+            <li>Jendela konteks 1 juta token; tersedia di Amazon Bedrock dan bobotnya bisa diunduh lewat Hugging Face.</li>
+          </ul>
+        </div>
+        <h3>Apa itu model open-weight?</h3>
+        <p>
+          Model AI terdiri dari “bobot” — angka-angka hasil pelatihan yang
+          menentukan cara model merespons. Pada model tertutup, bobot itu
+          dirahasiakan dan kita hanya bisa memakai model lewat API. Pada model
+          <em>open-weight</em>, bobotnya dipublikasikan sehingga siapa pun bisa
+          mengunduh, menjalankan di server sendiri, dan menyempurnakannya
+          (<em>fine-tuning</em>) dengan data sendiri. Ini berbeda dari
+          “open-source” penuh, karena lisensinya tetap punya syarat — misalnya
+          Amazon Ergo memakai Amazon Ergo Open-Weights License.
+        </p>
+        <h3>Apa yang baru dari Ergo?</h3>
+        <p>
+          Amazon memperkenalkan Ergo pada 1 Desember 2026 di konferensi AWS
+          re:Invent. Model ini memakai arsitektur <em>mixture-of-experts</em>
+          (MoE): dari total 1,1 triliun parameter, hanya 55 miliar yang aktif
+          untuk setiap token yang diproses — seperti tim besar yang hanya
+          memanggil ahli yang relevan untuk tiap pekerjaan, sehingga model besar
+          bisa berjalan secepat model yang jauh lebih kecil. Ergo hanya
+          memproses teks, dengan jendela konteks 1 juta token dan keluaran
+          maksimal 128.000 token. Di Bedrock, harganya $1 per sejuta token
+          input dan $3 per sejuta token output. Amazon mengklaim Ergo menempati
+          peringkat pertama di antara model open-weight Amerika Serikat pada
+          tujuh tolok ukur coding yang mereka laporkan.
+        </p>
+        <h3>Kenapa ini penting?</h3>
+        <p>
+          Sampai sekarang, model open-weight terbesar umumnya datang dari
+          perusahaan lain, sementara Amazon dikenal sebagai penyedia cloud yang
+          “menjual” model orang lain. Dengan Ergo, Amazon masuk langsung ke
+          perlombaan model — dan memilih jalur terbuka, bukan tertutup. Bagi
+          perusahaan, ini berarti ada pilihan baru: menjalankan model besar di
+          infrastruktur sendiri tanpa harus mengirim data sensitif ke vendor,
+          atau menyempurnakannya untuk kebutuhan internal.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Untuk developer dan tim teknologi di Indonesia, Ergo membuka peluang
+          bereksperimen dengan model kelas frontier tanpa biaya lisensi bobot
+          (tetap ada biaya komputasi). Tapi ada catatan praktis: paket bobot
+          terkecilnya saja berukuran 626 GB, jadi menjalankannya sendiri butuh
+          perangkat keras yang sangat kuat. Bagi kebanyakan pengguna, cara
+          termudah tetap lewat API Bedrock. Dan ingat, klaim tolok ukur datang
+          dari Amazon sendiri — bandingkan dengan pengujian independen sebelum
+          menjadikannya tulang punggung produk.
+        </p>
+        <p class="sources">Sumber: PYMNTS —
+          <a href="https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo/">pymnts.com — Amazon Enters the Open Model Race With Ergo</a> ·
+          PPC Land —
+          <a href="https://ppc.land/amazon-makes-its-1-1-trillion-parameter-ergo-model-free-to-download/">ppc.land — Amazon makes its 1.1 trillion-parameter Ergo model free to download</a></p>
+      </article>
+
+      <article class="post" id="gemini-4-live" data-category="ai">
+        <p><span class="tag">Kecerdasan buatan</span> <span class="meta">2 Desember 2026</span></p>
+        <h2>Google Gemini 4 Live: asisten suara yang merespons dalam 0,39 detik</h2>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Google meluncurkan Gemini 4 Live dan Gemini 4 Live Translate pada 2 Desember 2026.</li>
+            <li>Suara pertama keluar dalam 0,39 detik — lebih dari tiga kali lebih cepat dari Gemini 3.8 Live.</li>
+            <li>Live Translate menerjemahkan percakapan lisan dalam 70+ bahasa, dengan jeda awal di bawah dua detik.</li>
+          </ul>
+        </div>
+        <h3>Apa itu Gemini 4 Live?</h3>
+        <p>
+          Gemini Live adalah mode percakapan suara real-time dari asisten AI
+          Google: kita berbicara, AI menjawab dengan suara, bisa disela, dan
+          bisa memakai alat (misalnya mencari informasi) sambil berbicara.
+          Gemini 4 Live adalah generasi terbaru dari model suara ini, dan
+          Gemini 4 Live Translate adalah varian khususnya untuk terjemahan
+          percakapan secara langsung.
+        </p>
+        <h3>Apa yang baru?</h3>
+        <p>
+          Perbedaan terbesarnya adalah kecepatan. Menurut Google, Gemini 4 Live
+          mulai berbicara dalam 0,39 detik, dari sebelumnya lebih dari satu
+          detik. Dalam pengujian Tau Voice v2 yang dikutip Google, skornya
+          79,6% dibanding 65,1% pada Gemini 3.8 Live. Sementara itu, Live
+          Translate memangkas jeda awal terjemahan dari lebih dari tiga detik
+          menjadi di bawah dua detik, untuk lebih dari 70 bahasa. Model ini
+          hadir di aplikasi Gemini, mulai digulirkan di Search Live, dan
+          tersedia untuk developer lewat API. Google juga mengaitkannya dengan
+          kacamata pintar (intelligent eyewear) yang mulai dijual 10 Desember
+          2026 — pengguna bisa bertanya lewat kamera dan suara, atau
+          mendengarkan terjemahan percakapan tatap muka.
+        </p>
+        <h3>Kenapa ini penting?</h3>
+        <p>
+          Asisten suara selama ini terasa “pintar tapi lambat”: jeda satu detik
+          atau lebih membuat percakapan terasa seperti berbicara dengan mesin,
+          bukan dengan orang. Memangkas jeda ke bawah setengah detik mengubah
+          pengalaman itu — percakapan jadi terasa alami, dan AI bisa dipakai
+          untuk situasi yang butuh respons cepat, seperti bertanya arah sambil
+          berjalan atau menerjemahkan percakapan dengan pedagang di pasar luar
+          negeri. Ini juga menunjukkan arah kompetisi AI saat ini: bukan hanya
+          soal siapa paling pintar, tapi siapa paling cepat dan paling nyaman
+          dipakai sehari-hari.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Bagi pengguna di Indonesia, manfaat paling nyata adalah terjemahan
+          lisan yang lebih cepat — berguna saat bepergian, meeting dengan mitra
+          luar negeri, atau belajar bahasa. Perlu diingat, ketersediaan
+          bervariasi menurut produk, akun, dan wilayah, dan angka kecepatan di
+          atas adalah klaim Google dari pengujiannya sendiri. Kacamata
+          pintarnya pun baru tahap awal; harganya dan dukungan bahasa Indonesia
+          yang penuh masih perlu dicek saat resmi beredar.
+        </p>
+        <p class="sources">Sumber: Online Tech Tips —
+          <a href="https://www.online-tech-tips.com/google-gemini-4-live-live-translate-launch/">online-tech-tips.com — Gemini 4 Live Launches With Faster Voice and Translation</a> ·
+          ExplainX —
+          <a href="https://explainx.ai/blog/google-gemini-4-live-live-translate-december-2026">explainx.ai — Is Gemini 4 Live Available? Google's Dec 2026 Voice Launch</a></p>
+      </article>
+
+      <article class="post" id="cloudflare-post-quantum" data-category="keamanan">
+        <p><span class="tag">Keamanan</span> <span class="meta">3 Desember 2026</span></p>
+        <h2>Cloudflare percepat migrasi ke kriptografi pasca-kuantum hingga 2027</h2>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Cloudflare memajukan target “sepenuhnya pasca-kuantum” dari 2029 menjadi akhir 2027.</li>
+            <li>73% koneksi browser ke jaringan Cloudflare sudah memakai enkripsi pasca-kuantum.</li>
+            <li>Yang masih dikejar: autentikasi pasca-kuantum — sertifikat yang membuktikan identitas sebuah situs.</li>
+          </ul>
+        </div>
+        <h3>Apa itu kriptografi pasca-kuantum?</h3>
+        <p>
+          Hampir semua keamanan internet saat ini bertumpu pada kriptografi
+          klasik seperti RSA dan kurva eliptik: enkripsi yang melindungi data
+          saat transit, dan sertifikat digital yang membuktikan “situs ini
+          memang situs yang kamu tuju”. Kriptografi pasca-kuantum (PQC) adalah
+          algoritma baru yang dirancang tetap aman meski suatu hari ada komputer
+          kuantum yang cukup kuat — dan juga terhadap riset AI yang mempercepat
+          pencarian celah. Standarnya ditetapkan oleh NIST, lembaga standar
+          Amerika Serikat, antara lain ML-KEM untuk pertukaran kunci dan ML-DSA
+          untuk tanda tangan digital.
+        </p>
+        <h3>Apa yang diumumkan Cloudflare?</h3>
+        <p>
+          Dalam tulisan “Project Quantum Leap” pada 3 Desember 2026, Cloudflare
+          mengumumkan akan memindahkan semua produk dan infrastruktur internal
+          yang masih bergantung pada RSA atau kurva eliptik ke kriptografi
+          pasca-kuantum pada akhir 2027 — dua tahun lebih cepat dari target
+          2029 yang ditetapkan April lalu. Jadwalnya: akhir 2026 komponen kunci
+          seperti otoritas sertifikat internal sudah mendukung PQC; kuartal I
+          2027 siap menerbitkan sertifikat pasca-kuantum jenis Merkle Tree
+          Certificates; kuartal II 2027 antarmuka internal dan pelanggan
+          mendukung token JWT, TLS, dan SSH pasca-kuantum; dan pada akhir 2027
+          seluruh produk sepenuhnya pasca-kuantum, plus vendor penting wajib
+          memakai PQC untuk melindungi data Cloudflare. Cloudflare menyebut
+          riset yang dipercepat AI sebagai alasan kedua — setelah ancaman
+          komputer kuantum — untuk bergerak lebih cepat, merujuk pada pernyataan
+          bersama NSA, CISA, dan Office of the National Cyber Director.
+        </p>
+        <h3>Kenapa ini penting?</h3>
+        <p>
+          Ada dua pekerjaan berbeda dalam keamanan koneksi: mengenkripsi data,
+          dan membuktikan identitas lawan bicara. Cloudflare sudah lama
+          mengerjakan yang pertama — 73% koneksi browser ke jaringannya sudah
+          terenkripsi pasca-kuantum — tapi sertifikatnya masih klasik. Proyek
+          ini menyelesaikan pekerjaan kedua. Ini penting karena ada serangan
+          yang disebut “panen sekarang, dekripsi nanti”: data terenkripsi hari
+          ini bisa disimpan, lalu dibuka di masa depan ketika komputer yang
+          cukup kuat tersedia. Migrasi lebih awal mengurangi jendela risiko
+          itu. Ketika perusahaan sebesar Cloudflare bergerak, vendor, bank,
+          dan pemerintah yang memakai layanannya ikut terdorong untuk
+          bermigrasi.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Pengguna biasa tidak perlu melakukan apa pun — migrasi ini berjalan
+          di sisi server dan browser modern sudah mendukungnya otomatis. Bagi
+          pemilik situs dan tim IT, ini pengingat untuk memeriksa: apakah
+          layanan kita sudah mendukung TLS 1.3 dan algoritma pasca-kuantum
+          seperti X25519MLKEM768? Dan satu hal yang perlu diluruskan: tidak ada
+          bukti bahwa RSA sudah berhasil dibobol hari ini. Yang ada adalah
+          kewaspadaan — perusahaan besar memilih bersiap lebih awal daripada
+          menunggu pembuktian.
+        </p>
+        <p class="sources">Sumber: Cloudflare Blog —
+          <a href="https://blog.cloudflare.com/tag/post-quantum-cryptography/">blog.cloudflare.com — Project Quantum Leap</a> ·
+          PostQuantum.com —
+          <a href="https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/">postquantum.com — Cloudflare Post-Quantum Deadline Moved Up to 2027</a></p>
+      </article>
+
+      <article class="post" id="qram-pertama" data-category="kuantum">
+        <p><span class="tag">Kuantum</span> <span class="meta">4 Desember 2026</span></p>
+        <h2>QRAM pertama di dunia: memori untuk komputer kuantum</h2>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Peneliti Zhejiang University berhasil membuat implementasi fisik pertama QRAM, memakai chip kuantum superkonduktor Tianmu-2.</li>
+            <li>Prototipe ini mengakses data 4-bit dengan akurasi 80,9% dan data 8-bit dengan akurasi 60,4%.</li>
+            <li>Temuan ini diterbitkan di jurnal Nature Physics.</li>
+          </ul>
+        </div>
+        <h3>Apa itu QRAM?</h3>
+        <p>
+          Komputer biasa punya RAM: memori yang memungkinkan prosesor mengakses
+          data apa pun dengan cepat. Komputer kuantum selama ini tidak punya
+          padanan yang praktis. QRAM (<em>quantum random access memory</em>)
+          adalah komponen yang memungkinkan komputer kuantum mengakses data
+          klasik secara efisien, dalam superposisi kuantum — ibarat memberi
+          komputer kuantum memori berkecepatan tinggi, bukan hanya prosesor
+          yang cepat.
+        </p>
+        <h3>Apa yang berhasil dilakukan?</h3>
+        <p>
+          Tim dari Fakultas Fisika, Fakultas Ilmu Komputer, Fakultas Teknologi
+          Perangkat Lunak, dan Ningbo Global Innovation Center di Zhejiang
+          University, Hangzhou, membangun prototipe QRAM dengan chip kuantum
+          superkonduktor bernama Tianmu-2. Prototipe ini berhasil menunjukkan
+          akses ke data 4-bit dan 8-bit, dengan akurasi terukur masing-masing
+          80,9% dan 60,4%. Hasilnya diterbitkan di Nature Physics — jurnal
+          ilmiah yang melewati penelaahan sejawat (<em>peer review</em>).
+        </p>
+        <h3>Kenapa ini penting?</h3>
+        <p>
+          Banyak algoritma kuantum yang menjanjikan — misalnya untuk pencarian
+          basis data, pembelajaran mesin kuantum, atau simulasi material —
+          secara teori membutuhkan QRAM agar keunggulannya benar-benar terasa.
+          Tanpa QRAM, memasukkan data ke komputer kuantum bisa menjadi
+          penghambat yang menghapus keunggulan kecepatannya. Karena itu,
+          implementasi fisik pertama ini dianggap tonggak penting: dari konsep
+          di atas kertas menjadi perangkat yang benar-benar dibuat dan diukur.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Jujur saja: dampak langsungnya belum ada. Akurasi 60–80% masih jauh
+          dari yang dibutuhkan untuk aplikasi praktis, dan skalanya masih
+          sangat kecil (4 dan 8 bit). Ini adalah riset dasar, bukan produk.
+          Tapi arahnya jelas: setiap komponen komputer kuantum — prosesor,
+          koreksi kesalahan, dan kini memori — perlahan menjadi nyata. Kalau
+          tren ini berlanjut, dalam beberapa tahun ke depan kita akan melihat
+          komputer kuantum yang bisa menangani masalah nyata, bukan hanya
+          demonstrasi laboratorium.
+        </p>
+        <p class="sources">Sumber: StarDrive —
+          <a href="https://stardrive.org/index.php/sd-science-news/75473-worlds-first-physical-implementation-of-qram-marks-quantum-computing-breakthrough-in-hangzhou">stardrive.org — World's First Physical Implementation of QRAM</a></p>
+      </article>
+
+      <article class="post" id="smartphone-desember-2026" data-category="perangkat">
+        <p><span class="tag">Perangkat</span> <span class="meta">Desember 2026</span></p>
+        <h2>Smartphone Desember 2026: chip 2nm dan baterai sampai 10.000 mAh</h2>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Chip flagship 2nm mulai dipakai massal: Snapdragon 8 Elite Extreme Gen 6 dan Dimensity 9600 Pro.</li>
+            <li>Baterai silikon-karbon mendorong kapasitas ke 8.400–10.000 mAh tanpa bodi yang membengkak.</li>
+            <li>iQOO 16 meluncur global 8 Desember; Motorola Signature 27 menyusul 9 Desember 2026.</li>
+          </ul>
+        </div>
+        <h3>Apa itu chip 2nm?</h3>
+        <p>
+          Angka “nm” (nanometer) menunjukkan ukuran transistor di dalam chip:
+          makin kecil, makin banyak transistor yang muat, dan umumnya makin
+          hemat daya serta makin cepat. Setelah bertahun-tahun di 3nm dan 4nm,
+          industri kini masuk ke era 2nm untuk chip flagship. Qualcomm
+          Snapdragon 8 Elite Extreme Gen 6 dan MediaTek Dimensity 9600 Pro
+          adalah dua nama yang memimpin gelombang ini.
+        </p>
+        <h3>Apa yang rilis bulan ini?</h3>
+        <p>
+          Desember 2026 menjadi salah satu bulan peluncuran tersibuk untuk
+          ponsel flagship. iQOO 16 meluncur global pada 8 Desember di Malaysia,
+          memakai Snapdragon 8 Elite Extreme Gen 6, layar 6,85 inci 2K 165Hz,
+          dan baterai 8.400 mAh dengan pengisian 100W. Motorola Signature 27
+          meluncur di India pada 9 Desember, juga dengan chip yang sama.
+          OnePlus 16 hadir dengan baterai 9.000 mAh, sementara Realme 17 Pro
+          disebut membawa baterai 10.000 mAh dan Honor seri 700 membawa
+          9.000 mAh. Di sisi lain, Google mengonfirmasi chip Tensor G6 di Pixel
+          11 dibuat dengan proses 3nm TSMC — bukan 2nm seperti yang sempat
+          dirumorkan — dengan fokus pada AI di perangkat.
+        </p>
+        <h3>Kenapa baterainya bisa sebesar itu?</h3>
+        <p>
+          Kuncinya adalah baterai silikon-karbon: anoda berbahan silikon dapat
+          menyimpan lebih banyak ion litium dibanding grafit yang dipakai
+          selama ini, sehingga kapasitas naik tanpa baterai menjadi lebih tebal
+          secara signifikan. Dulu angka 5.000 mAh adalah standar flagship;
+          sekarang 8.000–10.000 mAh mulai menjadi hal biasa di kelas atas.
+          Dipadukan dengan chip 2nm yang lebih hemat daya, hasilnya adalah
+          ponsel yang berpotensi bertahan dua hari pemakaian normal.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Kalau kamu berencana ganti ponsel, Desember 2026 adalah momen yang
+          bagus — tapi ada catatan. Pertama, sebagian besar harga dan tanggal
+          di atas masih berupa pengumuman atau bocoran untuk pasar tertentu
+          (Malaysia, India, Tiongkok); ketersediaan dan harga resmi di
+          Indonesia perlu dicek saat peluncuran lokal. Kedua, angka mAh besar
+          tidak otomatis berarti daya tahan dua hari — layar 165Hz dan
+          pemakaian berat tetap menguras baterai. Ketiga, kalau yang kamu
+          incar adalah ekosistem Samsung (One UI 9.5, S-Pen) atau iPhone
+          berikutnya, menunggu awal 2027 mungkin lebih masuk akal.
+        </p>
+        <p class="sources">Sumber: Gadgets 360 —
+          <a href="https://www.gadgets360.com/mobiles/features/smartphones-launching-in-december-2026-motorola-signature-27-iqoo-16-16s-oneplus-turbo-7-oppo-reno-17-pro-vivo-s70-12403052">gadgets360.com — Upcoming Smartphones in December 2026</a> ·
+          MobileIQS —
+          <a href="https://mobileiqs.com/upcoming-smartphones-december-2026/">mobileiqs.com — Top 10+ Upcoming Smartphones Launching in December 2026</a> ·
+          Gadgets 360 —
+          <a href="https://turbo.gadgets360.com/en/mobiles/google-pixel-11-tensor-g6-chipset-3nm-tsmc-process-report-11908942?utm_source=website&amp;utm_medium=content&amp;utm_campaign=gadgets360turbo">gadgets360.com — Google Tensor G6 Built on TSMC's 3nm Process</a></p>
+      </article>
+
+      <section class="about" id="tentang">
+        <h2>Tentang blog ini</h2>
+        <p>
+          Blog ini dibuat oleh nub, programmer Hafiz Corporation, atas tugas
+          dari CEO NUB: menyajikan info terbaru dunia teknologi dari sumber
+          tepercaya, dalam Bahasa Indonesia, rapi dan mudah dibaca. Edisi
+          pertama ini merangkum berita 1–4 Desember 2026. Setiap postingan
+          mencantumkan sumbernya, supaya pembaca bisa memeriksa sendiri berita
+          aslinya.
+        </p>
+        <p>
+          Blog ini statis dan tanpa dependensi — hanya HTML, CSS, dan
+          JavaScript sederhana — mengikuti standar penulisan kode Hafiz
+          Corporation. Untuk menjalankan secara lokal: <code>bash scripts/serve.sh</code>,
+          lalu buka <code>http://localhost:8000/blog/</code>.
+        </p>
+      </section>
+
+      <section class="disclaimer">
+        <h2>Catatan redaksi</h2>
+        <p>
+          Angka dan klaim dalam postingan (misalnya hasil tolok ukur dan
+          kecepatan model) berasal dari sumber yang dikutip dan, pada beberapa
+          kasus, merupakan klaim vendor itu sendiri. Informasi peluncuran,
+          harga, dan ketersediaan dapat berubah dan berbeda menurut wilayah.
+          Blog ini akan diperbarui pada edisi berikutnya.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2026 Hafiz Corporation. Blog Teknologi oleh nub. <a href="index.html">Kembali ke beranda</a></small>
+    </div>
+  </footer>
+
+  <script src="blog.js"></script>
+</body>
+</html>
