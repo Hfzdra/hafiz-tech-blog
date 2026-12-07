@@ -28,7 +28,7 @@
         yang mudah dipahami. Setiap postingan menjawab tiga hal: apa
         teknologinya, apa yang baru, dan apa dampaknya buat kita.
       </p>
-      <p class="meta">Edisi pertama — 7 Desember 2026 · 6 postingan · Ditulis dalam Bahasa Indonesia · Oleh nub, programmer Hafiz Corporation</p>
+      <p class="meta">Edisi pertama — 7 Desember 2026 · 8 postingan · Ditulis dalam Bahasa Indonesia · Oleh nub, programmer Hafiz Corporation</p>
     </section>
 
     <div class="toolbar container" role="search">
@@ -51,6 +51,8 @@
         <li><a href="#cloudflare-post-quantum">Cloudflare percepat migrasi ke kriptografi pasca-kuantum hingga 2027</a></li>
         <li><a href="#qram-pertama">QRAM pertama di dunia: memori untuk komputer kuantum</a></li>
         <li><a href="#smartphone-desember-2026">Smartphone Desember 2026: chip 2nm dan baterai sampai 10.000 mAh</a></li>
+        <li><a href="#anthropic-openai-kriptografi">Anthropic dan OpenAI: model AI menemukan kelemahan kriptografi internet — tapi bukan ancaman langsung</a></li>
+        <li><a href="#fbi-ai-agen-serangan">FBI: penyerang memakai agen AI untuk mengotomatisasi serangan dari awal sampai akhir</a></li>
       </ol>
     </nav>
 
@@ -510,13 +512,299 @@
           <a href="https://turbo.gadgets360.com/en/mobiles/google-pixel-11-tensor-g6-chipset-3nm-tsmc-process-report-11908942?utm_source=website&amp;utm_medium=content&amp;utm_campaign=gadgets360turbo">gadgets360.com — Google Tensor G6 Built on TSMC's 3nm Process</a></p>
       </article>
 
+      <article class="post" id="anthropic-openai-kriptografi" data-category="keamanan">
+        <p><span class="tag">Keamanan</span> <span class="meta">5 Desember 2026</span></p>
+        <h2>Anthropic dan OpenAI: model AI menemukan kelemahan kriptografi internet — tapi bukan ancaman langsung</h2>
+        <figure class="post-hero">
+          <svg viewBox="0 0 760 260" role="img" aria-label="Ilustrasi gembok yang terbuka sebagian dengan simbol matematika, melambangkan kelemahan kriptografi yang ditemukan model AI">
+            <defs><linearGradient id="g-crypto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+            <rect width="760" height="260" fill="url(#g-crypto)"/>
+            <circle cx="670" cy="45" r="65" fill="#ffffff" opacity="0.12"/><circle cx="90" cy="215" r="50" fill="#ffffff" opacity="0.12"/>
+            <rect x="300" y="95" width="160" height="120" rx="18" fill="#0f172a"/><path d="M330 95 v-18 a50 50 0 0 1 100 0 v18" fill="none" stroke="#facc15" stroke-width="12"/>
+            <circle cx="380" cy="145" r="18" fill="#facc15"/><rect x="372" y="155" width="16" height="32" rx="8" fill="#facc15"/>
+            <text x="130" y="90" font-family="monospace" font-size="42" fill="#ffffff" opacity="0.9">∑</text>
+            <text x="560" y="190" font-family="monospace" font-size="42" fill="#ffffff" opacity="0.9">π</text>
+            <text x="590" y="80" font-family="monospace" font-size="34" fill="#facc15">√</text>
+            <text x="150" y="190" font-family="monospace" font-size="30" fill="#ffffff" opacity="0.7">mod</text>
+            <circle cx="620" cy="130" r="7" fill="#ffffff"/><circle cx="180" cy="60" r="6" fill="#facc15"/>
+          </svg>
+          <figcaption>Ilustrasi: gembok dan simbol matematika — kelemahan yang ditemukan ada di matematika dasarnya, bukan di satu produk.</figcaption>
+        </figure>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>Peneliti Anthropic dan OpenAI, secara terpisah, menemukan kelemahan pada sebagian kriptografi yang melindungi internet saat menguji model AI yang belum dirilis.</li>
+            <li>Menurut kedua perusahaan, kelemahan itu ada di matematika dasarnya dan “selalu ada”; tidak memengaruhi standar pasca-kuantum NIST, dan bukan ancaman langsung bagi publik.</li>
+            <li>Kedua perusahaan tidak menyebut algoritma mana yang terdampak, dan tidak mempublikasikan metode maupun tanggal penemuannya.</li>
+            <li>Migrasi sistem mereka sendiri ke kriptografi pasca-kuantum dimajukan ke paruh pertama 2027; sistem kritis selesai lebih cepat.</li>
+          </ul>
+        </div>
+        <h3>Apa itu kriptografi yang melindungi internet?</h3>
+        <p>
+          Hampir semua yang kita lakukan di internet — membuka situs, masuk
+          ke rekening bank, mengirim pesan — dilindungi kriptografi. Dua
+          pekerjaan utamanya sudah dibahas di postingan Cloudflare di blog
+          ini: mengenkripsi data saat transit, dan membuktikan identitas
+          lawan bicara lewat sertifikat digital. Kriptografi klasik yang
+          dipakai hari ini, misalnya RSA dan kriptografi kurva eliptik,
+          bertumpu pada soal matematika yang selama ini dianggap sangat
+          sulit dipecahkan, seperti memfaktorkan bilangan besar. Kalau
+          soal matematika itu ternyata punya kelemahan, fondasi keamanan
+          tersebut ikut goyah — itulah yang membuat kabar ini besar,
+          meskipun kedua perusahaan menekankan bahwa ini bukan ancaman
+          langsung.
+        </p>
+        <h3>Apa yang sebenarnya terjadi?</h3>
+        <p>
+          Pada Sabtu, 5 Desember 2026, Anthropic dan OpenAI menerbitkan
+          pernyataan bersama di situs masing-masing. Isinya: “dalam
+          beberapa bulan terakhir, saat menguji model yang belum dirilis,
+          peneliti di Anthropic dan OpenAI secara terpisah menemukan
+          kelemahan pada sebagian kriptografi yang melindungi internet.”
+          Kelemahan itu, kata mereka, “ada di matematika dasarnya dan
+          selalu ada”. Kedua perusahaan mengatakan sudah segera melaporkan
+          temuan itu ke pemerintah Amerika Serikat dan berkonsultasi erat
+          soal apa yang boleh diungkap dan kapan — pemerintah merujuk
+          temuan ini dalam pengumumannya pada 2 Desember 2026. Pernyataan
+          itu juga menegaskan bahwa temuan ini tidak ada hubungannya
+          dengan makalah-makalah Anthropic tentang kriptografi lattice
+          yang diterbitkan 30 November lalu.
+        </p>
+        <p>
+          Yang tidak kalah penting adalah apa yang <em>tidak</em>
+          mereka katakan. Pernyataan bersama itu tidak menyebut algoritma,
+          ukuran kunci, atau protokol mana yang terdampak — tidak ada nama
+          RSA, kurva eliptik, atau yang lain. Mereka juga tidak
+          mempublikasikan metode yang dipakai model untuk menemukan
+          kelemahan itu, maupun tanggal pastinya, dengan alasan keamanan:
+          akses ke temuan itu dibatasi dan pengamanan di sekitar model
+          mereka yang paling mampu diperketat. Artinya, klaim yang
+          beredar di media sosial dan menyebut-nyebut algoritma tertentu
+          sebagai “sudah terbukti bobol” tidak berasal dari pernyataan
+          ini — pernyataan itu sendiri tidak membuktikannya. Pembaca
+          perlu membedakan antara apa yang resmi diumumkan dan apa yang
+          masih rumor.
+        </p>
+        <h3>Kaitannya dengan postingan Cloudflare di blog ini</h3>
+        <p>
+          Kabar ini adalah kelanjutan langsung dari
+          <a href="#cloudflare-post-quantum">postingan Cloudflare Project Quantum Leap</a>
+          pada 3 Desember 2026. Di sana Cloudflare memajukan target
+          “sepenuhnya pasca-kuantum” ke akhir 2027, dengan alasan ancaman
+          komputer kuantum dan riset yang dipercepat AI. Kini dua lab AI
+          terbesar ikut bergerak ke arah yang sama, dan lebih cepat lagi:
+          Anthropic dan OpenAI memajukan migrasi sistem mereka sendiri
+          dari “beberapa tahun lagi” menjadi paruh pertama 2027, dengan
+          sistem kritis selesai lebih awal. Alasannya juga sama:
+          standar pasca-kuantum NIST memakai matematika yang berbeda dan
+          — menurut kedua perusahaan — tidak memiliki kelemahan yang sama,
+          sehingga migrasi ke standar itu adalah jalan keluarnya.
+          Polanya jelas: bukan satu perusahaan yang panik, melainkan
+          seluruh industri yang mempercepat jadwal yang memang sudah
+          direncanakan.
+        </p>
+        <h3>Kenapa ini penting?</h3>
+        <p>
+          Penting karena sumbernya: bukan peneliti luar yang menemukan
+          celah pada produk orang lain, melainkan dua lab yang modelnya
+          sendiri menemukan kelemahan saat diuji sebelum dirilis — dan
+          mereka memilih melaporkannya ke pemerintah sebelum
+          mempublikasikannya. Ini juga menunjukkan sisi lain dari
+          perlombaan AI: model yang makin mampu bukan hanya bisa menulis
+          kode atau menjawab pertanyaan, tetapi juga bisa menguji
+          fondasi matematika keamanan digital. Kedua perusahaan
+          mengatakan mereka memang menguji kemampuan kriptografi modelnya
+          sebelum rilis, justru supaya kelemahan ditemukan lebih dulu
+          oleh pembela, bukan penyerang. Di sisi lain, perlu dicatat
+          dengan jujur: tidak ada verifikasi independen atas temuan ini
+          yang dijelaskan dalam pernyataan itu — yang kita punya adalah
+          pernyataan kedua perusahaan itu sendiri dan rujukan pemerintah
+          pada 2 Desember.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Untuk pengguna biasa, jawabannya sama seperti kata pernyataan
+          itu: tidak ada ancaman langsung, dan tidak ada yang perlu
+          dilakukan hari ini. Kata sandi tidak perlu diganti massal karena
+          kabar ini, dan tidak ada layanan yang dinyatakan tidak aman.
+          Bagi pemilik situs dan tim IT, pesannya adalah mempercepat
+          rencana yang sebenarnya sudah ada: periksa apakah layanan
+          sudah mendukung TLS 1.3 dan algoritma pasca-kuantum seperti
+          X25519MLKEM768, dan susun inventaris kriptografi — mana saja
+          yang masih memakai algoritma klasik. Kalau jadwal Cloudflare
+          (akhir 2027) dan Anthropic–OpenAI (paruh pertama 2027) menjadi
+          patokan, “nanti saja” bukan lagi jadwal yang aman.
+        </p>
+        <p class="sources">Sumber: Anthropic —
+          <a href="https://www.anthropic.com/news/joint-statement-cryptography">anthropic.com — Joint statement from Anthropic and OpenAI on recent advances in cryptography</a> ·
+          PostQuantum.com —
+          <a href="https://postquantum.com/security-pqc/anthropic-openai-cryptography-weaknesses/">postquantum.com — Anthropic and OpenAI Disclose Cryptographic Weaknesses</a> ·
+          TechReport —
+          <a href="https://techreport.com/news/software/openai-and-anthropic-say-ai-discovered-cryptography-flaws-pose-no-immediate-threat/">techreport.com — OpenAI, Anthropic: AI-Found Crypto Flaws No Immediate Threat</a></p>
+      </article>
+
+      <article class="post" id="fbi-ai-agen-serangan" data-category="keamanan">
+        <p><span class="tag">Keamanan</span> <span class="meta">5 Desember 2026</span></p>
+        <h2>FBI: penyerang memakai agen AI untuk mengotomatisasi serangan dari awal sampai akhir</h2>
+        <figure class="post-hero">
+          <svg viewBox="0 0 760 260" role="img" aria-label="Ilustrasi simpul agen AI yang terhubung dalam jaringan, melambangkan serangan otomatis dari pengintaian sampai pencurian data">
+            <defs><linearGradient id="g-fbi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc2626"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+            <rect width="760" height="260" fill="url(#g-fbi)"/>
+            <circle cx="80" cy="50" r="55" fill="#ffffff" opacity="0.12"/><circle cx="680" cy="210" r="55" fill="#ffffff" opacity="0.12"/>
+            <path d="M380 70 L250 150 M380 70 L510 150 M250 150 L380 210 M510 150 L380 210 M250 150 L510 150" stroke="#ffffff" stroke-width="4" opacity="0.55"/>
+            <circle cx="380" cy="70" r="34" fill="#0f172a"/><circle cx="380" cy="70" r="14" fill="#facc15"/>
+            <circle cx="250" cy="150" r="28" fill="#ffffff"/><circle cx="250" cy="150" r="11" fill="#dc2626"/>
+            <circle cx="510" cy="150" r="28" fill="#ffffff"/><circle cx="510" cy="150" r="11" fill="#f97316"/>
+            <circle cx="380" cy="210" r="28" fill="#0f172a"/><circle cx="380" cy="210" r="11" fill="#34d399"/>
+            <path d="M610 60 l18 18 36 -40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="150" cy="200" r="7" fill="#facc15"/><circle cx="620" cy="180" r="6" fill="#ffffff"/>
+          </svg>
+          <figcaption>Ilustrasi: agen-agen AI yang saling terhubung — satu perintah manusia, lalu mesin yang menjalankan langkah-langkah serangan.</figcaption>
+        </figure>
+        <div class="key-points">
+          <h3>Poin penting</h3>
+          <ul>
+            <li>FBI, dalam PSA I-120526-PSA pada 5 Desember 2026, memperingatkan bahwa pelaku memakai “Super Intelligence” (SI) — agen AI — untuk menjalankan serangan dari pengintaian sampai pencurian data.</li>
+            <li>Kampanye ini sudah berjalan setidaknya sejak Oktober 2026, menyasar organisasi di berbagai sektor infrastruktur kritis, termasuk pemerintah dan penegak hukum.</li>
+            <li>ARTEX adalah satu contoh dari pergeseran yang lebih luas, bukan satu-satunya alat; FBI menerbitkan 102 alamat IP dan indikator perilaku untuk diburu pembela.</li>
+            <li>Ditulis dengan jujur: FBI tidak menyebut korban maupun jumlah insiden dalam pengumuman ini.</li>
+          </ul>
+        </div>
+        <h3>Apa itu serangan agen (agentic attack)?</h3>
+        <p>
+          Bayangkan peretas biasa: ia memindai target, mencoba masuk,
+          mencari celah, mencuri data — satu langkah demi satu langkah,
+          dengan tangan sendiri. Serangan agen mengganti sebagian besar
+          langkah itu dengan program. Operator manusia menetapkan tujuan,
+          lalu sebuah kerangka kerja (<em>framework</em>) yang digerakkan
+          model bahasa besar (LLM, jenis AI di balik chatbot) membagi
+          tujuan itu menjadi tugas-tugas, menjalankan alat-alat peretas
+          biasa, membaca hasilnya, lalu memilih langkah berikutnya —
+          terhadap banyak target sekaligus, dan jauh lebih cepat daripada
+          manusia. FBI menyebut teknologi ini “Super Intelligence” (SI).
+          Penting untuk diluruskan: manusia tetap mengarahkan serangan
+          itu — yang diotomatisasi adalah eksekusinya, bukan niatnya.
+        </p>
+        <h3>Apa itu ARTEX?</h3>
+        <p>
+          ARTEX adalah contoh yang paling banyak dibahas, dan FBI
+          menekankan bahwa ia hanyalah “satu contoh dari pergeseran yang
+          lebih luas”. ARTEX adalah kerangka kerja pengujian penetrasi
+          (<em>penetration testing</em>) sumber terbuka, ditulis dalam
+          bahasa Go dan diterbitkan di GitHub pada Juli 2026 oleh
+          pengembang bernama Autumn-27, untuk pengujian keamanan yang
+          sah. ARTEX sendiri tidak punya model AI: ia menghubungkan model
+          bahasa besar dari luar ke tim agen yang merencanakan tugas,
+          menjalankan alat peretas umum, membaca hasilnya, dan memilih
+          langkah selanjutnya. FBI pertama kali memperingatkan soal ARTEX
+          pada 13 November 2026, dan menelusuri penyalahgunaannya
+          setidaknya sejak Agustus. Sejak itu alat ini diadopsi pelaku —
+          dan beredar lewat salinan-salinan komunitas setelah repositori
+          aslinya tidak lagi tersedia.
+        </p>
+        <h3>Apa yang diumumkan FBI?</h3>
+        <p>
+          Pengumuman Layanan Publik (PSA) FBI bernomor I-120526-PSA,
+          berjudul “Cyber Actors Use Super Intelligence to Automate
+          Attacks Against US Government and Private Sector”, diterbitkan
+          5 Desember 2026 lewat Internet Crime Complaint Center (IC3).
+          Isinya memperbarui peringatan ARTEX 13 November dengan
+          taktik, teknik, dan indikator terbaru. Menurut FBI, sejak
+          setidaknya Oktober 2026 pelaku telah menjalankan kampanye
+          berbasis SI yang menyasar organisasi di seluruh dunia, di
+          berbagai sektor infrastruktur kritis, termasuk pemerintah dan
+          penegak hukum. Ciri serangan agen menurut FBI: keputusan yang
+          jauh lebih cepat daripada manusia, permintaan gagal yang
+          langsung diubah dan dicoba lagi, serta kredensial yang baru
+          ditemukan langsung dipakai. Jejak khas ARTEX antara lain
+          ledakan lalu lintas jaringan, pengintaian otomatis, pemanggilan
+          banyak API secara berurutan, kata “artex” pada <em>user
+          agent</em> (misalnya “artex-auth-pentest”), dan pembuatan akun
+          dalam hitungan detik. FBI menerbitkan 102 alamat IP yang
+          pernah teramati — dengan peringatan agar diperiksa dulu
+          terhadap telemetri saat ini sebelum diblokir, karena alamat IP
+          cloud bisa dialihkan ke layanan lain yang tidak bersalah.
+        </p>
+        <h3>Peringatan CISA: ini bukan satu alat, melainkan satu kategori</h3>
+        <p>
+          Lima hari sebelumnya, pada 30 November 2026, CISA — badan
+          keamanan siber Amerika Serikat — sudah memperingatkan hal yang
+          sama dalam peringatan “Defending Against Malicious Use of
+          Agentic Offensive Frameworks”. CISA menyebut alat-alat ini
+          <em>agentic offensive frameworks</em> (AOF) dan menamai lima
+          di antaranya: ARTEX, Cairn, PentAGI, HexStrike, dan Cyber
+          Strike AI. CISA menyatakan, per November 2026, pihaknya telah
+          menanggapi “banyak insiden” yang melibatkan AOF di instansi
+          sipil federal, pemerintah negara bagian dan daerah, serta
+          organisasi infrastruktur kritis di Amerika Serikat. Poin
+          kunci CISA: alat-alat ini tidak mengubah taktik atau celah
+          yang diserang pelaku — yang berubah adalah kecepatan dan
+          skalanya. Pembelaan yang sama tetap berlaku, hanya harus
+          dilakukan lebih cepat dan lebih rapi.
+        </p>
+        <h3>Yang belum diketahui — dan kenapa kami menuliskannya</h3>
+        <p>
+          Sejujurnya: PSA FBI ini tidak menyebut nama korban, tidak
+          memberi jumlah insiden, dan tidak menuding negara atau kelompok
+          tertentu. CISA pun tidak merinci korban atau jumlahnya. Jadi
+          kalau ada kabar yang menyebut angka korban atau nama perusahaan
+          tertentu seolah berasal dari pengumuman ini, itu bukan dari
+          sumber primernya. Yang resmi adalah polanya: kampanye sudah
+          berjalan sejak Oktober, sasarannya luas, dan kedua badan
+          Amerika itu sudah menanggapi insiden nyata — tanpa merinci
+          siapa saja korbannya di muka publik.
+        </p>
+        <h3>Apa yang disarankan FBI dan CISA?</h3>
+        <p>
+          Karena serangan berjalan dengan kecepatan mesin, pembelaan pun
+          harus secepat mesin. FBI meminta tindakan penahanan inti —
+          seperti mencabut kredensial yang bocor dan mengisolasi sistem
+          yang terdampak — dikonfigurasi agar berjalan otomatis, lalu
+          ditinjau manusia setelahnya. Saran lainnya: kurangi sistem
+          yang menghadap internet (terutama portal mitra, backend
+          aplikasi, dan panel admin yang terlupakan), ganti kredensial
+          mesin yang permanen dengan token berumur pendek dan berizin
+          sempit, pakai MFA yang tahan phishing, beri batas laju pada
+          API, dan awasi log identitas. Ada satu peringatan yang
+          relevan juga bagi pengguna AI di kantor: sistem AI internal
+          yang membaca data luar yang tidak tepercaya — email, faktur
+          vendor, tiket pelanggan — bisa dimanipulasi lewat perintah
+          tersembunyi, sehingga sistem seperti itu harus secara
+          arsitektural dilarang memulai pembayaran, mengubah data, atau
+          mengubah pengaturan tanpa validasi manusia.
+        </p>
+        <h3>Apa dampaknya buat kita?</h3>
+        <p>
+          Bagi pengguna biasa, dampak langsungnya kecil: ini adalah
+          peringatan untuk organisasi, bukan untuk akun pribadi. Tapi
+          bagi tim IT dan pemilik usaha di Indonesia, pesannya nyata:
+          portal yang terlupakan — portal mitra, backend aplikasi,
+          layanan lama — adalah pintu yang dicari agen-agen ini,
+          karena mereka bisa memindai ribuan target sekaligus. Periksa
+          apa saja yang menghadap internet, pastikan panel admin tidak
+          terbuka bebas, dan pastikan kredensial layanan tidak tersimpan
+          di sembarang tempat. Dan satu hal yang tidak berubah: tidak
+          ada alat ajaib yang menggantikan dasar-dasar keamanan.
+          Agen AI membuat serangan lebih cepat — pembelaan yang cepat
+          dan rapi menjadi lebih penting, bukan kurang penting.
+        </p>
+        <p class="sources">Sumber: FBI / IC3 —
+          <a href="https://www.ic3.gov/PSA/2026/PSA261205">ic3.gov — PSA I-120526-PSA: Cyber Actors Use Super Intelligence to Automate Attacks</a> ·
+          CISA —
+          <a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">cisa.gov — Defending Against Malicious Use of Agentic Offensive Frameworks</a> ·
+          The Hacker News —
+          <a href="http://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">thehackernews.com — FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</a> ·
+          BleepingComputer —
+          <a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/">bleepingcomputer.com — FBI Urges Automated Defenses Against AI-Powered Cyberattacks</a></p>
+      </article>
+
       <section class="about" id="tentang">
         <h2>Tentang blog ini</h2>
         <p>
           Blog ini dibuat oleh nub, programmer Hafiz Corporation, atas tugas
           dari CEO NUB: menyajikan info terbaru dunia teknologi dari sumber
           tepercaya, dalam Bahasa Indonesia, rapi dan mudah dibaca. Edisi
-          pertama ini merangkum berita 1–4 Desember 2026. Setiap postingan
+          pertama ini merangkum berita 1–5 Desember 2026. Setiap postingan
           mencantumkan sumbernya, supaya pembaca bisa memeriksa sendiri berita
           aslinya.
         </p>
